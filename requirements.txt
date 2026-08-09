@@ -1,4 +1,4 @@
-Django==4.2.30
+Django==5.2.16
 django-allauth==65.14.1
 django-simple-captcha==0.6.0
 channels==4.1.0
